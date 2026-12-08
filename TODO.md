@@ -168,6 +168,7 @@ up to date at the end of every milestone.
 - **Interval**: 60 s by default, 30 s – 1 h.
 - **Not done**: Bluetooth (none), scenes, widgets, fan setpoints per mode,
   durations, heater nominal power, ventilation stop.
+- 2026-12-08 — Logo: permitted; https://www.flexit.com/en/ header logo (inline SVG of the header bar, copied as is to assets/logo.svg); no terms, brand or press page found on the site; holder read in the footer: © 2026 Flexit AS.
 
 ## Next patch
 

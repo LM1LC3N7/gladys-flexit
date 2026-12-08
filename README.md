@@ -47,3 +47,5 @@ Buliński), the library of Home Assistant's Flexit Nordic integration. See
 ## License
 
 Apache License 2.0, see [LICENSE](LICENSE).
+
+Flexit and its logo are trademarks of Flexit AS. This integration is unofficial and is not affiliated with, endorsed or sponsored by Flexit AS.

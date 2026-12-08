@@ -105,3 +105,5 @@ same Gladys device and its history are kept.
 - Stopping the ventilation is not offered.
 - The integration keeps in `/data` only the time of its last read and the
   serial number of the unit.
+
+Flexit and its logo are trademarks of Flexit AS. This integration is unofficial and is not affiliated with, endorsed or sponsored by Flexit AS.

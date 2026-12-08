@@ -119,3 +119,5 @@ le même appareil Gladys et son historique sont conservés.
 - L’arrêt de la ventilation n’est pas proposé.
 - L’intégration ne garde dans `/data` que l’heure de sa dernière lecture et le
   numéro de série de la centrale.
+
+Flexit et son logo sont des marques de Flexit AS. Cette intégration est non officielle, sans lien avec Flexit AS ni approuvée par Flexit AS.
